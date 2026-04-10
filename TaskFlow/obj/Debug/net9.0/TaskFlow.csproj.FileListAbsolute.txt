@@ -1,0 +1,14 @@
+c:\Users\Franco\Desktop\NuevoAct2\TaskFlow\bin\Debug\net9.0\TaskFlow.exe
+C:\Users\Franco\Desktop\NuevoAct2\TaskFlow\bin\Debug\net9.0\TaskFlow.deps.json
+C:\Users\Franco\Desktop\NuevoAct2\TaskFlow\bin\Debug\net9.0\TaskFlow.runtimeconfig.json
+c:\Users\Franco\Desktop\NuevoAct2\TaskFlow\bin\Debug\net9.0\TaskFlow.dll
+c:\Users\Franco\Desktop\NuevoAct2\TaskFlow\bin\Debug\net9.0\TaskFlow.pdb
+c:\Users\Franco\Desktop\NuevoAct2\TaskFlow\obj\Debug\net9.0\TaskFlow.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Franco\Desktop\NuevoAct2\TaskFlow\obj\Debug\net9.0\TaskFlow.AssemblyInfoInputs.cache
+c:\Users\Franco\Desktop\NuevoAct2\TaskFlow\obj\Debug\net9.0\TaskFlow.AssemblyInfo.cs
+c:\Users\Franco\Desktop\NuevoAct2\TaskFlow\obj\Debug\net9.0\TaskFlow.csproj.CoreCompileInputs.cache
+c:\Users\Franco\Desktop\NuevoAct2\TaskFlow\obj\Debug\net9.0\TaskFlow.dll
+c:\Users\Franco\Desktop\NuevoAct2\TaskFlow\obj\Debug\net9.0\refint\TaskFlow.dll
+c:\Users\Franco\Desktop\NuevoAct2\TaskFlow\obj\Debug\net9.0\TaskFlow.pdb
+C:\Users\Franco\Desktop\NuevoAct2\TaskFlow\obj\Debug\net9.0\TaskFlow.genruntimeconfig.cache
+C:\Users\Franco\Desktop\NuevoAct2\TaskFlow\obj\Debug\net9.0\ref\TaskFlow.dll
